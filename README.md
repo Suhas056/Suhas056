@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hey, I'm Suhas 👋
 
-<!--
-**Suhas056/Suhas056** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Engineering Student • Developer in Progress • Builder 🚀
 
-Here are some ideas to get you started:
+I'm a 2nd-year engineering student learning software development by
+solving problems, building projects, and participating in hackathons.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently turning:
+
+**Ideas → Code → Projects**
+
+---
+
+## 🧑‍💻 About Me
+
+- 🎓 2nd Year Engineering Student
+- 🧠 Currently focusing on Data Structures & Algorithms
+- ☕ Practicing DSA with Java
+- 📱 Learning Dart and moving into Flutter
+- 🚀 Building projects to learn by doing
+- 🏆 Interested in hackathons and real-world problem solving
+- 💼 Working towards my first software internship
+
+---
+
+## ⚡ What I'm Learning
+
+### Programming
+
+`Java` `Python` `Dart` `C`
+
+### Development
+
+`Flutter` `Git` `GitHub` `Android Studio` `VS Code`
+
+### Currently Focusing On
+
+```text
+Data Structures & Algorithms  █████████░░  Learning
+Java                          █████████░░  Practicing
+Dart                          ██████████░  Learning
+Flutter                       ██░░░░░░░░░  Starting
+Projects                      ████░░░░░░░  Building
