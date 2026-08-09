@@ -1,43 +1,56 @@
-# Hey, I'm Suhas 👋
+<div align="center">
 
-### Engineering Student • Developer in Progress • Builder 🚀
+# 👋 Hey, I'm Suhas
 
-I'm a 2nd-year engineering student learning software development by
-solving problems, building projects, and participating in hackathons.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=2nd+Year+Engineering+Student;Java+%7C+Python+%7C+Dart;Learning+Data+Structures+%26+Algorithms;Building+Mobile+Apps+with+Flutter;Learning+%7C+Building+%7C+Improving+%F0%9F%9A%80" />
 
-Currently turning:
+<br>
 
-**Ideas → Code → Projects**
+<img src="https://komarev.com/ghpvc/?username=Suhas056&style=for-the-badge&color=blue" />
+
+</div>
 
 ---
 
 ## 🧑‍💻 About Me
 
-- 🎓 2nd Year Engineering Student
-- 🧠 Currently focusing on Data Structures & Algorithms
-- ☕ Practicing DSA with Java
-- 📱 Learning Dart and moving into Flutter
-- 🚀 Building projects to learn by doing
-- 🏆 Interested in hackathons and real-world problem solving
-- 💼 Working towards my first software internship
+I'm a 2nd-year engineering student interested in **software development,
+problem solving, and building things that actually work.**
+
+Currently, I'm focused on:
+
+- 🧠 Data Structures & Algorithms
+- ☕ Java
+- 📱 Dart & Flutter
+- 🚀 Building projects
+- 🏆 Hackathons
+- 💼 Preparing for software internships
+
+I learn by building, breaking things, debugging them, and trying again.
 
 ---
 
-## ⚡ What I'm Learning
+## ⚡ Tech Stack
 
-### Programming
+<div align="center">
 
-`Java` `Python` `Dart` `C`
+<img src="https://skillicons.dev/icons?i=java,python,dart,c,flutter,git,github,vscode,androidstudio&perline=5" />
 
-### Development
+</div>
 
-`Flutter` `Git` `GitHub` `Android Studio` `VS Code`
+---
 
-### Currently Focusing On
+## 🧠 DSA Journey
+
+Currently working through:
 
 ```text
-Data Structures & Algorithms  █████████░░  Learning
-Java                          █████████░░  Practicing
-Dart                          ██████████░  Learning
-Flutter                       ██░░░░░░░░░  Starting
-Projects                      ████░░░░░░░  Building
+Arrays → Hashing → Binary Search → Linked Lists
+                         ↓
+              Stacks & Queues
+                         ↓
+                      Trees
+                         ↓
+                     Graphs
+                         ↓
+               Dynamic Programming
