@@ -1,56 +1,76 @@
 <div align="center">
 
-# 👋 Hey, I'm Suhas
+# Hi, I'm Suhas 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=2nd+Year+Engineering+Student;Java+%7C+Python+%7C+Dart;Learning+Data+Structures+%26+Algorithms;Building+Mobile+Apps+with+Flutter;Learning+%7C+Building+%7C+Improving+%F0%9F%9A%80" />
+**BTech Student at VIT-AP | Aspiring AI / Software Engineer**
 
-<br>
+Building practical applications with Python, Flutter, and local LLMs.
 
-<img src="https://komarev.com/ghpvc/?username=Suhas056&style=for-the-badge&color=blue" />
+<p>
+  <a href="https://github.com/Suhas056"><img src="https://komarev.com/ghpvc/?username=Suhas056&style=flat-square&color=blue" alt="Profile views" /></a>
+</p>
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
+## About
 
-I'm a 2nd-year engineering student interested in **software development,
-problem solving, and building things that actually work.**
+I'm a second-year engineering student interested in **AI-powered applications, software engineering, and problem solving**. I enjoy learning by building projects, experimenting with tools, and improving through iteration.
 
-Currently, I'm focused on:
+- 🤖 Exploring LLM applications and AI agents
+- 🐍 Building with Python and local models through Ollama
+- 📱 Developing mobile applications with Flutter and Dart
+- 🧩 Practicing Data Structures & Algorithms in Java
+- 🎯 Looking for internship opportunities in AI/LLM applications and software development
 
-- 🧠 Data Structures & Algorithms
-- ☕ Java
-- 📱 Dart & Flutter
-- 🚀 Building projects
-- 🏆 Hackathons
-- 💼 Preparing for software internships
+## Featured Projects
 
-I learn by building, breaking things, debugging them, and trying again.
+### LARVA — Personal AI Assistant
+A Python-based personal assistant exploring local LLM-powered interaction and desktop automation.
 
----
+- Ollama-powered local model integration
+- App launching and fuzzy app-name matching
+- Voice interaction and wake-word workflow
+- Web search and screenshot utilities
+- Persistent memory using SQLite
 
-## ⚡ Tech Stack
+[View repository](https://github.com/Suhas056/LARVA)
+
+### AI Study Buddy
+A Flutter learning companion prototype designed to help students study from their materials.
+
+- Chat-oriented study experience
+- PDF-focused learning workflow and summaries
+- Quiz and flashcard concepts
+- Study planning and progress UI
+- Mock VTOP integration for demonstrating the flow
+
+> Current implementation is a prototype; integrations described as mock are not live VTOP services.
+
+[View repository](https://github.com/Suhas056/Study-Buddy)
+
+### CryoSeat — Cool Before You Ride
+A student engineering prototype exploring pre-cooling a motorcycle seat using thermoelectric cooling and airflow.
+
+- Recognized among the **Top 10 projects out of 964** in Engineering Clinics
+
+## Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python,dart,c,flutter,git,github,vscode,androidstudio&perline=5" />
+<img src="https://skillicons.dev/icons?i=python,java,dart,flutter,sqlite,git,github,vscode,androidstudio&perline=5" />
 
 </div>
 
+**Currently exploring:** Python application architecture, LLM integrations, backend APIs, and DSA.
+
+## Connect
+
+- GitHub: [@Suhas056](https://github.com/Suhas056)
+
 ---
 
-## 🧠 DSA Journey
-
-Currently working through:
-
-```text
-Arrays → Hashing → Binary Search → Linked Lists
-                         ↓
-              Stacks & Queues
-                         ↓
-                      Trees
-                         ↓
-                     Graphs
-                         ↓
-               Dynamic Programming
+<div align="center">
+  <i>Learn • Build • Iterate</i>
+</div>
