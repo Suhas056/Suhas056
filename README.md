@@ -53,9 +53,15 @@ A Flutter learning companion prototype designed to help students study from thei
 [View repository](https://github.com/Suhas056/Study-Buddy)
 
 ### CryoSeat — Cool Before You Ride
-A student engineering prototype exploring pre-cooling a motorcycle seat using thermoelectric cooling and airflow.
+A team-built, thermoelectric air-based motorcycle seat pre-cooling prototype addressing the discomfort of hot seats after parking in direct sunlight.
 
-- Recognized among the **Top 10 projects out of 964** in Engineering Clinics
+- **Approach:** Peltier-based thermoelectric cooling in an insulated cooling chamber
+- **Airflow:** Dedicated heat-dissipation system and blower-driven air routed through a flexible duct
+- **Seat interface:** 3D spacer mesh and perforated upholstery to distribute cooled airflow
+- **Embedded direction:** ESP32-based temperature monitoring, with automation planned
+- **Recognition:** **Top 10 Best Projects out of 964** at the Engineering Clinics Expo, Fall Semester 2026–2027, VIT-AP University; Certificate of Merit
+
+The team described the concept as moving from everyday rider discomfort to thermal engineering, airflow control, and embedded monitoring.
 
 ## Tech Stack
 
