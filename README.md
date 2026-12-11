@@ -8,6 +8,8 @@ Building practical applications with Python, Flutter, and local LLMs.
 
 <p>
   <a href="https://github.com/Suhas056"><img src="https://komarev.com/ghpvc/?username=Suhas056&style=flat-square&color=blue" alt="Profile views" /></a>
+  <a href="https://github.com/Suhas056/LARVA/actions/workflows/python-tests.yml"><img src="https://github.com/Suhas056/LARVA/actions/workflows/python-tests.yml/badge.svg" alt="LARVA tests" /></a>
+  <a href="https://github.com/Suhas056/Study-Buddy/actions/workflows/flutter-ci.yml"><img src="https://github.com/Suhas056/Study-Buddy/actions/workflows/flutter-ci.yml/badge.svg" alt="Study Buddy Flutter CI" /></a>
 </p>
 
 </div>
