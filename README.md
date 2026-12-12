@@ -53,15 +53,15 @@ A Flutter learning companion prototype designed to help students study from thei
 [View repository](https://github.com/Suhas056/Study-Buddy)
 
 ### CryoSeat — Cool Before You Ride
-I worked on CryoSeat with my team to develop a motorcycle-seat pre-cooling concept for the discomfort riders experience when a bike is parked in direct sunlight.
+I worked with my team to design and prototype **CryoSeat**, a motorcycle-seat pre-cooling concept aimed at reducing the discomfort of sitting on a seat heated by direct sunlight.
 
-- **Cooling concept:** Peltier-based thermoelectric cooling housed in an insulated chamber
-- **Airflow design:** A blower and heat-dissipation arrangement route air through flexible ducting toward the seat
-- **Seat interface:** 3D spacer mesh and a perforated seat-cover concept to help distribute airflow
-- **Embedded control:** I explored temperature monitoring and control using an ESP-based board; automated control was part of the planned development
-- **Recognition:** Our project was selected among the **Top 10 Best Projects out of 964** at the Engineering Clinics Expo, Fall Semester 2026–2027, VIT-AP University, and received a Certificate of Merit
+- **Thermoelectric cooling:** Used Peltier modules as the cooling element, housed in an insulated chamber.
+- **Airflow system:** Designed a blower-based arrangement with heat dissipation and flexible ducting to carry cooled air toward the seat.
+- **Seat interface:** Explored 3D spacer mesh and a perforated seat-cover layer to help distribute airflow.
+- **Embedded systems:** Worked with ESP-based temperature monitoring; automated control was part of our planned development.
+- **Recognition:** Our project earned a place among the **Top 10 Best Projects out of 964** at the Engineering Clinics Expo, Fall Semester 2026–2027, VIT-AP University, and received a Certificate of Merit.
 
-This project gave me hands-on experience translating a real rider comfort problem into a thermoelectric cooling, airflow, and embedded-systems design.
+Building CryoSeat let me apply thermoelectric cooling, airflow design, and embedded-system ideas to a practical rider-comfort problem.
 
 
 ## Tech Stack
