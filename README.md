@@ -29,26 +29,27 @@ I'm a second-year engineering student interested in **AI-powered applications, s
 ## Featured Projects
 
 ### LARVA — Personal AI Assistant
-A Python-based personal assistant exploring local LLM-powered interaction and desktop automation.
+I'm building **LARVA**, a Python personal assistant that connects an Ollama-powered model with desktop tools and persistent memory.
 
-- Ollama-powered local model integration
-- App launching and fuzzy app-name matching
-- Voice interaction and wake-word workflow
-- Web search and screenshot utilities
-- Persistent memory using SQLite
+- Integrated a locally run Ollama model
+- Added desktop app launching with fuzzy app-name matching
+- Built voice interaction and a wake-word workflow
+- Added web search and screenshot utilities
+- Implemented persistent memory with SQLite
+
 
 [View repository](https://github.com/Suhas056/LARVA)
 
 ### AI Study Buddy
-A Flutter learning companion prototype designed to help students study from their materials.
+I built a **Flutter study-companion prototype** focused on helping students work with their learning materials.
 
-- Chat-oriented study experience
-- PDF-focused learning workflow and summaries
-- Quiz and flashcard concepts
-- Study planning and progress UI
-- Mock VTOP integration for demonstrating the flow
+- Created a chat-oriented study experience
+- Developed PDF utility and learning-workflow components
+- Designed quiz, flashcard, study-planning, and progress concepts
+- Added a mock VTOP service to demonstrate the student-material flow
 
-> Current implementation is a prototype; integrations described as mock are not live VTOP services.
+> This is a prototype. VTOP data is mock data; it is not a live authenticated VTOP integration, and planned learning features are not all fully implemented.
+
 
 [View repository](https://github.com/Suhas056/Study-Buddy)
 
