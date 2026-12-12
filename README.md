@@ -88,9 +88,6 @@ I worked with my team on a motorcycle-seat pre-cooling prototype using thermoele
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=Suhas056&show_icons=true&hide_title=true&rank_icon= github&theme=transparent" alt="GitHub statistics" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Suhas056&layout=compact&theme=transparent&hide_title=true" alt="Top languages" />
 
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Suhas056&theme=transparent&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
 
