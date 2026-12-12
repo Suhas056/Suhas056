@@ -8,7 +8,7 @@ Building practical applications with Python, Flutter, and local LLMs.
 
 <p>
   <a href="https://github.com/Suhas056"><img src="https://komarev.com/ghpvc/?username=Suhas056&style=flat-square&color=blue" alt="Profile views" /></a>
-  <a href="https://www.linkedin.com/in/satya-suhas-8a42b436b/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="Connect on LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/satya-suhas-8a42b436b/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
   <a href="https://drive.google.com/file/d/19ygOHJ7oPGu9U2FgyQ_rmUU7vIG54SE6/view?usp=sharing" target="_blank"><img src="https://img.shields.io/badge/Resume-View%20PDF-4B5563?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="View resume PDF" /></a>
   <a href="https://github.com/Suhas056/LARVA/actions/workflows/python-tests.yml"><img src="https://github.com/Suhas056/LARVA/actions/workflows/python-tests.yml/badge.svg" alt="LARVA tests" /></a>
   <a href="https://github.com/Suhas056/Study-Buddy/actions/workflows/flutter-ci.yml"><img src="https://github.com/Suhas056/Study-Buddy/actions/workflows/flutter-ci.yml/badge.svg" alt="Study Buddy Flutter CI" /></a>
