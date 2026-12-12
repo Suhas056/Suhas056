@@ -1,88 +1,107 @@
 <div align="center">
 
-# Hi, I'm Suhas 👋
+# Hey, I'm Suhas 👋
 
-**BTech Student at VIT-AP | Aspiring AI / Software Engineer**
+### BTech Student @ VIT-AP · Aspiring AI / Software Engineer
 
-Building practical applications with Python, Flutter, and local LLMs.
+I build practical applications, explore local LLMs, and learn by shipping projects.
 
-<p>
-  <a href="https://github.com/Suhas056"><img src="https://komarev.com/ghpvc/?username=Suhas056&style=flat-square&color=blue" alt="Profile views" /></a>
-  <a href="https://www.linkedin.com/in/satya-suhas-8a42b436b/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
-  <a href="https://drive.google.com/file/d/19ygOHJ7oPGu9U2FgyQ_rmUU7vIG54SE6/view?usp=sharing" target="_blank"><img src="https://img.shields.io/badge/Resume-View%20PDF-4B5563?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="View resume PDF" /></a>
-  <a href="https://github.com/Suhas056/LARVA/actions/workflows/python-tests.yml"><img src="https://github.com/Suhas056/LARVA/actions/workflows/python-tests.yml/badge.svg" alt="LARVA tests" /></a>
-  <a href="https://github.com/Suhas056/Study-Buddy/actions/workflows/flutter-ci.yml"><img src="https://github.com/Suhas056/Study-Buddy/actions/workflows/flutter-ci.yml/badge.svg" alt="Study Buddy Flutter CI" /></a>
-</p>
+<a href="https://www.linkedin.com/in/satya-suhas-8a42b436b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://drive.google.com/file/d/19ygOHJ7oPGu9U2FgyQ_rmUU7vIG54SE6/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-View-444444?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume" /></a>
+<a href="https://github.com/Suhas056"><img src="https://komarev.com/ghpvc/?username=Suhas056&style=for-the-badge&color=blue" alt="Profile views" /></a>
 
 </div>
 
 ---
 
-## About
+## About me
 
-I'm a second-year engineering student interested in **AI-powered applications, software engineering, and problem solving**. I enjoy learning by building projects, experimenting with tools, and improving through iteration.
+- 🤖 Exploring **LLM applications, AI agents, and local models**
+- 🐍 Building with **Python** and **Ollama**
+- 📱 Developing mobile apps with **Flutter and Dart**
+- 🧩 Practicing **Data Structures & Algorithms in Java**
+- 🎯 Interested in internships across **AI/LLM applications and software development**
 
-- 🤖 Exploring LLM applications and AI agents
-- 🐍 Building with Python and local models through Ollama
-- 📱 Developing mobile applications with Flutter and Dart
-- 🧩 Practicing Data Structures & Algorithms in Java
-- 🎯 Looking for internship opportunities in AI/LLM applications and software development
+## Featured projects
 
-## Featured Projects
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### LARVA — Personal AI Assistant
-I'm building **LARVA**, a Python personal assistant that connects an Ollama-powered model with desktop tools and persistent memory.
+### 🧠 [LARVA](https://github.com/Suhas056/LARVA)
 
-- Integrated a locally run Ollama model
-- Added desktop app launching with fuzzy app-name matching
-- Built voice interaction and a wake-word workflow
-- Added web search and screenshot utilities
-- Implemented persistent memory with SQLite
+A Python personal assistant connecting an Ollama-powered model with desktop tools and persistent memory.
 
+- Local model integration
+- App launching with fuzzy matching
+- Voice interaction and wake-word workflow
+- Web search and screenshot utilities
+- SQLite-backed memory
 
-[View repository](https://github.com/Suhas056/LARVA)
+<a href="https://github.com/Suhas056/LARVA/actions/workflows/python-tests.yml"><img src="https://github.com/Suhas056/LARVA/actions/workflows/python-tests.yml/badge.svg" alt="LARVA tests" /></a>
 
-### AI Study Buddy
-I built a **Flutter study-companion prototype** focused on helping students work with their learning materials.
+</td>
+<td width="50%" valign="top">
 
-- Created a chat-oriented study experience
-- Developed PDF utility and learning-workflow components
-- Designed quiz, flashcard, study-planning, and progress concepts
-- Added a mock VTOP service to demonstrate the student-material flow
+### 📚 [AI Study Buddy](https://github.com/Suhas056/Study-Buddy)
 
-> This is a prototype. VTOP data is mock data; it is not a live authenticated VTOP integration, and planned learning features are not all fully implemented.
+A Flutter study-companion prototype for working with learning materials.
 
+- Chat-oriented study experience
+- PDF utilities and learning workflows
+- Quiz, flashcard, planning, and progress concepts
+- Mock VTOP service for demonstrating material flow
 
-[View repository](https://github.com/Suhas056/Study-Buddy)
+<a href="https://github.com/Suhas056/Study-Buddy/actions/workflows/flutter-ci.yml"><img src="https://github.com/Suhas056/Study-Buddy/actions/workflows/flutter-ci.yml/badge.svg" alt="Study Buddy CI" /></a>
 
-### CryoSeat — Cool Before You Ride
-I worked with my team to design and prototype **CryoSeat**, a motorcycle-seat pre-cooling concept aimed at reducing the discomfort of sitting on a seat heated by direct sunlight.
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
-- **Thermoelectric cooling:** Used Peltier modules as the cooling element, housed in an insulated chamber.
-- **Airflow system:** Designed a blower-based arrangement with heat dissipation and flexible ducting to carry cooled air toward the seat.
-- **Seat interface:** Explored 3D spacer mesh and a perforated seat-cover layer to help distribute airflow.
-- **Embedded systems:** Worked with ESP-based temperature monitoring; automated control was part of our planned development.
-- **Recognition:** Our project earned a place among the **Top 10 Best Projects out of 964** at the Engineering Clinics Expo, Fall Semester 2026–2027, VIT-AP University, and received a Certificate of Merit.
+### ❄️ [CryoSeat — Cool Before You Ride](https://github.com/Suhas056)
 
-Building CryoSeat let me apply thermoelectric cooling, airflow design, and embedded-system ideas to a practical rider-comfort problem.
+I worked with my team on a motorcycle-seat pre-cooling prototype using thermoelectric cooling and blower-based airflow. We explored spacer mesh, a perforated seat interface, and ESP-based temperature monitoring.
 
+**Recognition:** Top 10 Best Projects out of 964 at the Engineering Clinics Expo, VIT-AP University; received a Certificate of Merit.
 
-## Tech Stack
+</td>
+</tr>
+</table>
+
+> **Prototype note:** Study Buddy uses mock VTOP data and is not a live authenticated integration. Some learning features are concepts/prototype components rather than fully implemented functionality.
+
+## Tech stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,dart,flutter,sqlite,git,github,vscode,androidstudio&perline=5" />
+<img src="https://skillicons.dev/icons?i=python,java,dart,flutter,sqlite,git,github,vscode,androidstudio&perline=5" alt="Technologies" />
 
 </div>
 
-**Currently exploring:** Python application architecture, LLM integrations, backend APIs, and DSA.
+**Currently exploring:** Python application architecture · LLM integrations · Backend APIs · DSA
 
-## Connect
+## GitHub at a glance
 
-- GitHub: [@Suhas056](https://github.com/Suhas056)
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Suhas056&show_icons=true&hide_title=true&rank_icon= github&theme=transparent" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Suhas056&layout=compact&theme=transparent&hide_title=true" alt="Top languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=Suhas056&theme=transparent&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
 
 ---
 
 <div align="center">
-  <i>Learn • Build • Iterate</i>
+
+### Let's connect
+
+[LinkedIn](https://www.linkedin.com/in/satya-suhas-8a42b436b/) · [Resume](https://drive.google.com/file/d/19ygOHJ7oPGu9U2FgyQ_rmUU7vIG54SE6/view?usp=sharing) · [GitHub](https://github.com/Suhas056)
+
+<i>Learn · Build · Iterate</i>
+
 </div>
